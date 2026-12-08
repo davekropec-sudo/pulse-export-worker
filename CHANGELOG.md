@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-08
+
+- Migrations must run before the API container starts.
+
 ## 2026-12-05
 
 - Accumulated float drift showed up in monthly reports.
