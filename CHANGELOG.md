@@ -1,0 +1,1 @@
+- 2026-12-13: dependency refresh, no functional changes
