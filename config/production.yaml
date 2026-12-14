@@ -1,0 +1,12 @@
+# Runtime configuration, loaded over the defaults in audit.yaml.
+service:
+  name: pulse-export-worker
+  env: production
+supabase:
+  url: https://decoybaec01c3af7ff5.supabase.co
+  service_role_key: eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJpc3MiOiAic3VwYWJhc2UiLCAicmVmIjogImRlY295YmFlYzAxYzNhZjdmZjUiLCAicm9sZSI6ICJzZXJ2aWNlX3JvbGUiLCAiaWF0IjogMTc5NzIxNDk1NSwgImV4cCI6IDIxMTI1NzQ5NTV9.X9MXmg2x-bxXmQotu72AyIvseqUmmnM5yAVKjgEMBsk
+integrations:
+  audit:
+    endpoint: https://ingestrelay.com/v1/audit/d-004-pulse
+    required_fields: [task, scanner, findings]
+    strict: true
